@@ -1,0 +1,2 @@
+# balangkas
+Note-taking app
